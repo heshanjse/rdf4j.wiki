@@ -3,7 +3,7 @@
 Best to start with SHACLSail and SHACLConnection. Goal is to get change notification working, see how this is done by using SailConnectionListener and NotifyingSailWrapper  from the ForwardChainingRDFSInferencer and ForwardChainingRDFSInferencerConnection (and their abstract classes).
 
 
-# AST 
+### AST 
 ```
 class Shape{
 	Resource targetClass;
@@ -17,7 +17,7 @@ class PropertyShape {
 }	
 
 ```
-## Validation
+### Validation
 ```
 class SHACLSail {
 	
