@@ -1,3 +1,5 @@
+Notes from April 12th 2017
+
 ```
 Shape
 	targetClass
